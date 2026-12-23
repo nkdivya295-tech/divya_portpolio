@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Divya N K</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #f4f6fa;
+            color: #17243b;
+        }
+
+        header {
+            background: #071b3a;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #e5bd67;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 65px auto;
+            padding: 0 25px;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .heading h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #071b3a;
+            margin-bottom: 12px;
+        }
+
+        .heading p {
+            color: #68758a;
+            font-size: 15px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            border-top: 5px solid #c99b42;
+            box-shadow: 0 8px 25px rgba(7, 27, 58, 0.07);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .project-number {
+            color: #c99b42;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .project-card h2 {
+            color: #071b3a;
+            font-size: 21px;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #68758a;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .project-card h3 {
+            color: #071b3a;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #edf2f8;
+            color: #071b3a;
+            padding: 7px 11px;
+            border-radius: 5px;
+            margin: 4px 3px 0 0;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 18px;
+            color: #8a6727;
+            background: #fbf3e3;
+            padding: 7px 12px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        footer {
+            background: #071b3a;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 70px;
+            font-size: 13px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 14px;
+            }
+
+            .heading h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PORTFOLIO</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="biodata.html">Bio Data</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <div class="heading">
+        <h1>My Projects</h1>
+        <p>Academic and software development projects</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 01</div>
+
+            <h2>RiceVision</h2>
+
+            <p>
+                Development of a Lightweight Machine Learning Framework
+                for Rice Variety Identification. The project focuses on
+                identifying rice varieties from images using lightweight
+                machine learning techniques.
+            </p>
+
+            <h3>Technologies & Methods</h3>
+            <span class="tag">Python</span>
+            <span class="tag">MobileNetV3-Small</span>
+            <span class="tag">RBF SVM</span>
+            <span class="tag">PCA</span>
+            <span class="tag">Machine Learning</span>
+
+            <div class="status">Academic Project</div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 02</div>
+
+            <h2>FoodBridge</h2>
+
+            <p>
+                A food donation platform concept designed to connect
+                food donors such as restaurants and households with
+                NGOs and communities to help reduce food waste.
+            </p>
+
+            <h3>Technologies</h3>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">MongoDB</span>
+
+            <div class="status">Web Development Project</div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">PROJECT 03</div>
+
+            <h2>Academia–Industry Collaboration Portal</h2>
+
+            <p>
+                A portal concept that connects academic institutions
+                and industries through student skill mapping,
+                internships, projects, apprenticeships and placement
+                opportunities.
+            </p>
+
+            <h3>Key Features</h3>
+            <span class="tag">Skill Mapping</span>
+            <span class="tag">Internships</span>
+            <span class="tag">Placement</span>
+            <span class="tag">REST APIs</span>
+
+            <div class="status">Project Concept</div>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 Divya N K | Personal Portfolio
+</footer>
+
+</body>
+</html>

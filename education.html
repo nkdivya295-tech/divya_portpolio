@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Divya N K</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #f4f6fa;
+            color: #17243b;
+        }
+
+        header {
+            background: #071b3a;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #e5bd67;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: 65px auto;
+            padding: 0 25px;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .heading h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #071b3a;
+            margin-bottom: 12px;
+        }
+
+        .heading p {
+            color: #68758a;
+            font-size: 15px;
+        }
+
+        .education-card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 14px;
+            border-left: 5px solid #c99b42;
+            box-shadow: 0 8px 25px rgba(7, 27, 58, 0.07);
+            transition: 0.3s;
+        }
+
+        .education-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .education-card h2 {
+            color: #071b3a;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .education-card h3 {
+            color: #b18737;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .education-card p {
+            color: #667085;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .result {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 9px 16px;
+            background: #edf2f8;
+            color: #071b3a;
+            border-radius: 6px;
+            font-weight: 700;
+        }
+
+        footer {
+            background: #071b3a;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 70px;
+            font-size: 13px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .heading h1 {
+                font-size: 32px;
+            }
+
+            .education-card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PORTFOLIO</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="biodata.html">Bio Data</a>
+        <a href="education.html" class="active">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <div class="heading">
+        <h1>My Education</h1>
+        <p>My academic journey and educational achievements</p>
+    </div>
+
+    <div class="education-card">
+        <h2>Bachelor of Engineering (B.E.)</h2>
+        <h3>AGMR College of Engineering and Technology</h3>
+        <p>
+            Branch: Computer Science and Engineering (CSE)<br>
+            Location: Varur, Hubballi<br>
+            Current Semester: 5th Semester
+        </p>
+        <div class="result">CGPA: 8.82</div>
+    </div>
+
+    <div class="education-card">
+        <h2>Pre-University Course (PUC)</h2>
+        <h3>The Team Academy PU College</h3>
+        <p>
+            Location: Davanagere<br>
+            Stream: PCMB (Physics, Chemistry, Mathematics and Biology)
+        </p>
+        <div class="result">Percentage: 92.33%</div>
+    </div>
+
+    <div class="education-card">
+        <h2>SSLC (10th Standard)</h2>
+        <h3>STJ School</h3>
+        <p>
+            Location: Rattihalli
+        </p>
+        <div class="result">Percentage: 96.16%</div>
+    </div>
+
+</main>
+
+<footer>
+    © 2026 Divya N K | Personal Portfolio
+</footer>
+
+</body>
+</html>

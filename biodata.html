@@ -1,0 +1,604 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bio Data | Divya N K</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f3f7fd;
+    color: #142d50;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #061b43;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #8fc5ff;
+}
+
+/* PAGE TITLE */
+
+.page-heading {
+    background: linear-gradient(120deg, #061b43, #15549a);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-heading p {
+    color: #b9d9ff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.page-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.page-heading h1 span {
+    color: #9dcaff;
+}
+
+.page-heading .subtitle {
+    color: #e0ebfa;
+    letter-spacing: 0;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 10px 35px #0b2b6012;
+    border: 1px solid #e0e9f5;
+}
+
+/* PROFILE HEADER */
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #dce6f3;
+}
+
+.profile-photo {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    padding: 5px;
+    border: 4px solid #1769c2;
+    flex-shrink: 0;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+}
+
+.profile-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #061b43;
+}
+
+.profile-header p {
+    color: #64758c;
+    margin-top: 5px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e7f1ff;
+    color: #145ba7;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* SECTION HEADINGS */
+
+.section {
+    margin-top: 35px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #061b43;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.section-heading::after {
+    content: "";
+    height: 2px;
+    background: #d9e7f8;
+    flex: 1;
+}
+
+/* DETAILS */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.detail {
+    background: #f5f8fd;
+    padding: 17px;
+    border-radius: 10px;
+    border-left: 3px solid #1769c2;
+}
+
+.detail small {
+    display: block;
+    color: #718198;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.detail strong {
+    color: #142d50;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* EDUCATION TABLE */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+th {
+    background: #061b43;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    font-size: 13px;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #e0e8f2;
+    font-size: 13px;
+    color: #415675;
+}
+
+tr:nth-child(even) {
+    background: #f4f8fd;
+}
+
+/* PROJECTS AND SKILLS */
+
+.project-list,
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.project,
+.skill {
+    background: #f5f8fd;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #e1eaf5;
+}
+
+.project h3,
+.skill h3 {
+    color: #0b3972;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.project p,
+.skill p {
+    color: #65758c;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* DECLARATION */
+
+.declaration {
+    background: #edf4ff;
+    border-left: 4px solid #1769c2;
+    padding: 22px;
+    border-radius: 10px;
+    color: #425875;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* LINKS */
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.links a {
+    text-decoration: none;
+    background: #061b43;
+    color: white;
+    padding: 11px 17px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.links a:hover {
+    background: #1769c2;
+}
+
+/* FOOTER */
+
+footer {
+    background: #061b43;
+    color: #dce9fa;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 650px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .page-heading h1 {
+        font-size: 36px;
+    }
+
+    .profile-card {
+        padding: 22px;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .details-grid,
+    .project-list,
+    .skills-list {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        font-size: 20px;
+    }
+}
+
+@media print {
+    header, footer, .links {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .container {
+        margin: 10px auto;
+    }
+
+    .profile-card {
+        box-shadow: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">DNK | Divya N K</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="biodata.html">Bio Data</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="page-heading">
+    <p>PERSONAL PROFILE</p>
+    <h1>My <span>Bio Data</span></h1>
+    <p class="subtitle">A brief introduction to my academic and personal profile</p>
+</div>
+
+<main class="container">
+
+<div class="profile-card">
+
+    <!-- PROFILE -->
+
+    <div class="profile-header">
+        <div class="profile-photo">
+            <img src="assets/profile.jpg" alt="Divya N K">
+        </div>
+
+        <div>
+            <h2>Divya N K</h2>
+            <p>Computer Science and Engineering Student</p>
+            <span class="tag">B.E. | 5th Semester</span>
+        </div>
+    </div>
+
+    <!-- PERSONAL INFORMATION -->
+
+    <div class="section">
+        <h2 class="section-heading">Personal Information</h2>
+
+        <div class="details-grid">
+
+            <div class="detail">
+                <small>Full Name</small>
+                <strong>Divya N K</strong>
+            </div>
+
+            <div class="detail">
+                <small>Nationality</small>
+                <strong>Indian</strong>
+            </div>
+
+            <div class="detail">
+                <small>Occupation</small>
+                <strong>Student</strong>
+            </div>
+
+            <div class="detail">
+                <small>Department</small>
+                <strong>Computer Science and Engineering</strong>
+            </div>
+
+            <div class="detail">
+                <small>Email Address</small>
+                <strong>nkdivya295@gmail.com</strong>
+            </div>
+
+            <div class="detail">
+                <small>Current Semester</small>
+                <strong>5th Semester</strong>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- EDUCATION -->
+
+    <div class="section">
+        <h2 class="section-heading">Educational Qualifications</h2>
+
+        <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>B.E. – CSE</td>
+                    <td>AGMR College of Engineering and Technology, Varur</td>
+                    <td>8.82 CGPA</td>
+                </tr>
+
+                <tr>
+                    <td>PUC – PCMB</td>
+                    <td>The Team Academy PU College, Davanagere</td>
+                    <td>92.33%</td>
+                </tr>
+
+                <tr>
+                    <td>SSLC</td>
+                    <td>STJ School, Rattihalli</td>
+                    <td>96.16%</td>
+                </tr>
+            </tbody>
+        </table>
+        </div>
+    </div>
+
+    <!-- TECHNICAL SKILLS -->
+
+    <div class="section">
+        <h2 class="section-heading">Technical Skills</h2>
+
+        <div class="skills-list">
+
+            <div class="skill">
+                <h3>HTML & CSS</h3>
+                <p>Web page development and responsive styling.</p>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <p>Interactive website development.</p>
+            </div>
+
+            <div class="skill">
+                <h3>React.js</h3>
+                <p>Component-based frontend development.</p>
+            </div>
+
+            <div class="skill">
+                <h3>Node.js & Express.js</h3>
+                <p>Backend application development.</p>
+            </div>
+
+            <div class="skill">
+                <h3>MongoDB</h3>
+                <p>Database management.</p>
+            </div>
+
+            <div class="skill">
+                <h3>Git & GitHub</h3>
+                <p>Version control and project management.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- PROJECTS -->
+
+    <div class="section">
+        <h2 class="section-heading">Academic Projects</h2>
+
+        <div class="project-list">
+
+            <div class="project">
+                <h3>RiceVision</h3>
+                <p>
+                    A lightweight machine learning framework
+                    for rice variety identification using
+                    MobileNetV3-Small and an SVM classifier.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>FoodBridge</h3>
+                <p>
+                    A web platform concept connecting food donors
+                    with NGOs and communities to support food
+                    redistribution.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Academia–Industry Collaboration Portal</h3>
+                <p>
+                    A portal concept for student skill mapping,
+                    internships, projects and placement opportunities.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="section">
+        <h2 class="section-heading">Online Profiles</h2>
+
+        <div class="links">
+            <a href="mailto:nkdivya295@gmail.com">Email Me</a>
+
+            <a href="https://github.com/nkdivya295-tech"
+               target="_blank" rel="noopener">GitHub ↗</a>
+
+            <a href="https://www.linkedin.com/in/divya-nk-5195a2389/"
+               target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+    </div>
+
+    <!-- DECLARATION -->
+
+    <div class="section">
+        <h2 class="section-heading">Declaration</h2>
+
+        <div class="declaration">
+            I hereby declare that the information presented in
+            this bio-data is true and correct to the best of my
+            knowledge and belief.
+        </div>
+    </div>
+
+</div>
+</main>
+
+<footer>
+    © 2026 Divya N K | Personal Bio Data
+</footer>
+
+</body>
+</html>
